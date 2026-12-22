@@ -2,36 +2,6 @@
 
 面向大学生和应届毕业生的 Codex Skill。根据所学专业、目标单位、求职方向及招聘 JD，挖掘真实经历、优化简历内容、选择或适配模板，经过严格检查后交付 **同版式的可编辑 Word（`.docx`）和 PDF**。
 
-## 快速开始
-
-### 安装 Skill
-
-在已安装 Git 的 Windows 环境中，打开 PowerShell 并运行以下命令。
-
-```powershell
-git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "$env:USERPROFILE\.codex\skills\resume-builder"
-```
-
-macOS 或 Linux 可运行以下命令。
-
-```bash
-git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "${CODEX_HOME:-$HOME/.codex}/skills/resume-builder"
-```
-
-也可以下载或复制整个仓库，将包含 `SKILL.md` 的目录放到 Codex 的 `skills/resume-builder` 目录。Windows 使用自定义 `CODEX_HOME` 时，请将 Skill 安装到对应目录。
-
-### 直接使用
-
-重新开启 Codex 会话，使 Skill 被发现，然后输入自己的简历需求。
-
-```text
-使用 $resume-builder，根据我上传的简历及目标岗位，帮我优化校招简历。
-经历中有不清楚的地方请向我提问，最后交付可编辑 Word 和 PDF。
-```
-
-**通常只需安装 Skill，Python 环境和文档依赖由 Agent 自动检测与配置。** 若机器缺少文档导出软件或安装权限，Agent 会协助解决并说明所需操作。详细流程见 [运行环境与自动配置](#运行环境与自动配置)。
-
-通过 Git 克隆安装的用户可执行 `git pull --ff-only`（在 Skill 目录中运行）更新到最新版本。通过文件复制安装的用户可从仓库获取最新文件，并更新对应 Skill 目录。
 
 ## 适用场景
 
@@ -142,6 +112,38 @@ flowchart TD
 ```
 
 `SKILL.md` 是调用入口；`references/` 存放模块化写作、适配和验证规则；`assets/templates/` 管理模板、预览与固定版本来源；`scripts/` 执行模板选择、填充、导出及严格检查。
+
+## 快速开始
+
+### 安装 Skill
+
+在已安装 Git 的 Windows 环境中，打开 PowerShell 并运行以下命令。
+
+```powershell
+git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "$env:USERPROFILE\.codex\skills\resume-builder"
+```
+
+macOS 或 Linux 可运行以下命令。
+
+```bash
+git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "${CODEX_HOME:-$HOME/.codex}/skills/resume-builder"
+```
+
+也可以下载或复制整个仓库，将包含 `SKILL.md` 的目录放到 Codex 的 `skills/resume-builder` 目录。Windows 使用自定义 `CODEX_HOME` 时，请将 Skill 安装到对应目录。
+
+### 直接使用
+
+重新开启 Codex 会话，使 Skill 被发现，然后输入自己的简历需求。
+
+```text
+使用 $resume-builder，根据我上传的简历及目标岗位，帮我优化校招简历。
+经历中有不清楚的地方请向我提问，最后交付可编辑 Word 和 PDF。
+```
+
+**通常只需安装 Skill，Python 环境和文档依赖由 Agent 自动检测与配置。** 若机器缺少文档导出软件或安装权限，Agent 会协助解决并说明所需操作。详细流程见 [运行环境与自动配置](#运行环境与自动配置)。
+
+通过 Git 克隆安装的用户可执行 `git pull --ff-only`（在 Skill 目录中运行）更新到最新版本。通过文件复制安装的用户可从仓库获取最新文件，并更新对应 Skill 目录。
+
 
 ## 运行环境与自动配置
 
