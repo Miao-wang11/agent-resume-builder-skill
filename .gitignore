@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.download
+/.template-audit/
+/.resume-*/
+/work-resume*/
+/final-resume*/
+/output/
+/tmp/
+/resume.json
+/mapping.json
+/candidate.docx
+/candidate.pdf
+
+# These collections are restored directly from their original repositories.
+/assets/templates/academic-resume-template/*
+!/assets/templates/academic-resume-template/SOURCE.md
+/assets/templates/resume-collection/*
+!/assets/templates/resume-collection/SOURCE.md

@@ -1,0 +1,925 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "folder": "reactive-resume",
+      "commit": "0d44d18061487c6138e8aa2365212b64f58ab83c",
+      "license": "MIT",
+      "kind": "visual-reference",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1070,
+          "git_blob_sha": "474c93d9dc3f213c2fd6d735162777f6e9022021"
+        },
+        {
+          "path": "README.md",
+          "size": 23998,
+          "git_blob_sha": "f9baf13a7a4b69c74e687d81a82a3adc7eca6801"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/azurill.jpg",
+          "size": 71329,
+          "git_blob_sha": "1e24399c553a6ac0b43f4d18f02dd2d08061f34b"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/bronzor.jpg",
+          "size": 52615,
+          "git_blob_sha": "617b2b359363fa699358fec091f80c1fc0dd74c8"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/chikorita.jpg",
+          "size": 73128,
+          "git_blob_sha": "9a2a373e05c94629dc1d968eb04aa7b3109250ff"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/ditgar.jpg",
+          "size": 80189,
+          "git_blob_sha": "493727c3cdfa4bb8544335733f16e2b28f5d85a6"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/ditto.jpg",
+          "size": 71334,
+          "git_blob_sha": "c0cabdfe53a9eced06d239bd079c71bb446e7363"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/gengar.jpg",
+          "size": 86136,
+          "git_blob_sha": "d9af56daaa04b5fd0065c30ea99c23a75febcd06"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/glalie.jpg",
+          "size": 77647,
+          "git_blob_sha": "06a758fc9df2541bc516359e9d4313b12b1f6f4e"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/kakuna.jpg",
+          "size": 52303,
+          "git_blob_sha": "82b11422a24c493436038196ead49cd2c33f2cbf"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/lapras.jpg",
+          "size": 60996,
+          "git_blob_sha": "659a2d5faffea3562ff7c886823b87d46c5a82c8"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/leafish.jpg",
+          "size": 73644,
+          "git_blob_sha": "121b7a81c970dc70688c8912a19a1e1c8c3c8065"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/meowth.jpg",
+          "size": 57581,
+          "git_blob_sha": "a61dd6e456138653e77332d8ec154e3dc88dcb90"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/onyx.jpg",
+          "size": 53975,
+          "git_blob_sha": "9ea57f7db25058898c70ba93376e9f8c0c7abdb3"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/persian.jpg",
+          "size": 72058,
+          "git_blob_sha": "6478ab87ed70853f1c1a5d7e5c9361f912e93f99"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/pikachu.jpg",
+          "size": 78888,
+          "git_blob_sha": "36f7936786c6d32d2f523c6e1ee086bf399772b5"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/porygon.jpg",
+          "size": 71040,
+          "git_blob_sha": "5451764d90ecdc4e500db40b403492268ea014e5"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/rhyhorn.jpg",
+          "size": 61796,
+          "git_blob_sha": "a2d7a6dc9b4e801e9d39b5db8841791476c9e6dc"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/scizor.jpg",
+          "size": 57214,
+          "git_blob_sha": "77de25885e89547cfa6db3c295fec4baf507bcfa"
+        },
+        {
+          "path": "apps/web/public/templates/jpg/smeargle.jpg",
+          "size": 50063,
+          "git_blob_sha": "975539e44a200016973772ed12ec28ca214880ee"
+        }
+      ]
+    },
+    {
+      "repo": "posquit0/Awesome-CV",
+      "folder": "awesome-cv",
+      "commit": "dfe863541ccc6ea624c48338a7ce550494530b31",
+      "license": "LPPL-1.3c",
+      "kind": "latex-pdf-reference",
+      "files": [
+        {
+          "path": "LICENCE",
+          "size": 19107,
+          "git_blob_sha": "9566bc7ca8ddf9e58327f37ac4716632e2bf363d"
+        },
+        {
+          "path": "README.md",
+          "size": 11263,
+          "git_blob_sha": "bbd1a76f78ca0312b314bcaffec56f3832caebe1"
+        },
+        {
+          "path": "awesome-cv.cls",
+          "size": 32809,
+          "git_blob_sha": "c7e04605813db22781d4e2633a72e9f8d6330bc8"
+        },
+        {
+          "path": "examples/cv.pdf",
+          "size": 128604,
+          "git_blob_sha": "46fb58596902fb27a26c45f34a949041864f6256"
+        },
+        {
+          "path": "examples/cv.tex",
+          "size": 3886,
+          "git_blob_sha": "e32e9077dbd3468c3cc5b494566414ee76ac30e0"
+        },
+        {
+          "path": "examples/resume-0.png",
+          "size": 175394,
+          "git_blob_sha": "efe62cfd3fdaf06eafc91e9504e7071ac4a2d79e"
+        },
+        {
+          "path": "examples/resume-1.png",
+          "size": 142706,
+          "git_blob_sha": "54d7148454099c1806fbcaca50ed08d3be7e1cc3"
+        },
+        {
+          "path": "examples/resume.pdf",
+          "size": 120187,
+          "git_blob_sha": "410d7e213cebcd89b6691961ac43c0a254f15c67"
+        },
+        {
+          "path": "examples/resume.tex",
+          "size": 3948,
+          "git_blob_sha": "d36b1b16220538f93e0798908eb5743f1b8a03ff"
+        },
+        {
+          "path": "examples/resume/certificates.tex",
+          "size": 2355,
+          "git_blob_sha": "15de0456e5e6adb3decd175a44064996eb5137cf"
+        },
+        {
+          "path": "examples/resume/committees.tex",
+          "size": 887,
+          "git_blob_sha": "40191c203e4422f8ea903cc5aff0382d4db27847"
+        },
+        {
+          "path": "examples/resume/education.tex",
+          "size": 921,
+          "git_blob_sha": "71385283b442e750d7cfa22c595854a1e66f21ec"
+        },
+        {
+          "path": "examples/resume/experience.tex",
+          "size": 9037,
+          "git_blob_sha": "3fd0698475fb8815c9b56b51aa61e2d4a7aa5825"
+        },
+        {
+          "path": "examples/resume/extracurricular.tex",
+          "size": 1846,
+          "git_blob_sha": "24161e01f10cac9e966df4876b3afe71553a520c"
+        },
+        {
+          "path": "examples/resume/honors.tex",
+          "size": 4433,
+          "git_blob_sha": "a4e04d792ebcb3426d879b605bad6f04620dab38"
+        },
+        {
+          "path": "examples/resume/presentation.tex",
+          "size": 1525,
+          "git_blob_sha": "910e4b2102778a8197776a792a6421a43d9b8e65"
+        },
+        {
+          "path": "examples/resume/summary.tex",
+          "size": 1442,
+          "git_blob_sha": "bc94b886ea05179b184cbee39bb077b43732dbe4"
+        },
+        {
+          "path": "examples/resume/writing.tex",
+          "size": 860,
+          "git_blob_sha": "b1a840b7e3b8982da1d7f6c6ab71fdfd5f3609ef"
+        },
+        {
+          "path": "examples/cv/certificates.tex",
+          "size": 3378,
+          "git_blob_sha": "e90c769a381f478494018e18b604b8e2c6f4983c"
+        },
+        {
+          "path": "examples/cv/committees.tex",
+          "size": 1493,
+          "git_blob_sha": "41f452d022b0bd11b255b09c4bb29f739eaa43a3"
+        },
+        {
+          "path": "examples/cv/education.tex",
+          "size": 921,
+          "git_blob_sha": "71385283b442e750d7cfa22c595854a1e66f21ec"
+        },
+        {
+          "path": "examples/cv/experience.tex",
+          "size": 11788,
+          "git_blob_sha": "48e88bc4fa8f611abad11e0a5a5cdaa96637858f"
+        },
+        {
+          "path": "examples/cv/extracurricular.tex",
+          "size": 3751,
+          "git_blob_sha": "750890014a0331f761cb12dfd09eec326d56e975"
+        },
+        {
+          "path": "examples/cv/honors.tex",
+          "size": 5365,
+          "git_blob_sha": "c166900940c461b0a24182bcaadfa646cc47959e"
+        },
+        {
+          "path": "examples/cv/presentation.tex",
+          "size": 1896,
+          "git_blob_sha": "a6d153653f35a79b63a1cee27d4bb82a481909e4"
+        },
+        {
+          "path": "examples/cv/skills.tex",
+          "size": 1237,
+          "git_blob_sha": "6eebc68df030da27e450ae4b18ed60c32f51efd4"
+        },
+        {
+          "path": "examples/cv/writing.tex",
+          "size": 1226,
+          "git_blob_sha": "7817c7546bffab4aac4cd78f011098a0973731e1"
+        }
+      ]
+    },
+    {
+      "repo": "rendercv/rendercv",
+      "folder": "rendercv",
+      "commit": "d7414127c931a3b6095017bcf95e44d0e61798bd",
+      "license": "MIT",
+      "kind": "yaml-pdf-reference",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1128,
+          "git_blob_sha": "c3611e888bbcace7e551a0aeb6a319a55a669e66"
+        },
+        {
+          "path": "README.md",
+          "size": 7233,
+          "git_blob_sha": "ef45a7b0b7d49c685d86bc7f42f3a0cf036d86ab"
+        },
+        {
+          "path": "examples/John_Doe_ClassicTheme_CV.pdf",
+          "size": 87041,
+          "git_blob_sha": "857d4098df95951b35160dac8bcdcdf69df94bfa"
+        },
+        {
+          "path": "examples/John_Doe_ClassicTheme_CV.yaml",
+          "size": 12097,
+          "git_blob_sha": "6d481a6276d8e4380dea95ce1b4e9433815fdabf"
+        },
+        {
+          "path": "examples/John_Doe_EmberTheme_CV.pdf",
+          "size": 108102,
+          "git_blob_sha": "e13397429293259ea6bfcb1acdfe2cee50aef0b9"
+        },
+        {
+          "path": "examples/John_Doe_EmberTheme_CV.yaml",
+          "size": 12070,
+          "git_blob_sha": "2f3abdd80e8e8d1d5fde586f23be973c0abd35a0"
+        },
+        {
+          "path": "examples/John_Doe_EngineeringclassicTheme_CV.pdf",
+          "size": 96058,
+          "git_blob_sha": "b9fdcd0f18d3e964eec138d1bae0e7ae2163180a"
+        },
+        {
+          "path": "examples/John_Doe_EngineeringclassicTheme_CV.yaml",
+          "size": 12007,
+          "git_blob_sha": "fbe4863f2288b31152978c99fc7bf46d00a63dab"
+        },
+        {
+          "path": "examples/John_Doe_EngineeringresumesTheme_CV.pdf",
+          "size": 75248,
+          "git_blob_sha": "9bdb5092337572ace1c87f0b5fba7e714c61ed44"
+        },
+        {
+          "path": "examples/John_Doe_EngineeringresumesTheme_CV.yaml",
+          "size": 12000,
+          "git_blob_sha": "6011a794b296ddb7c1f1c14ea966aa3183b6e13b"
+        },
+        {
+          "path": "examples/John_Doe_HarvardTheme_CV.pdf",
+          "size": 79188,
+          "git_blob_sha": "adcf9c14a4e91be9fd6c78fa5261bf301244ec17"
+        },
+        {
+          "path": "examples/John_Doe_HarvardTheme_CV.yaml",
+          "size": 11973,
+          "git_blob_sha": "212aee98191f05938e124709b981907755b24eb8"
+        },
+        {
+          "path": "examples/John_Doe_InkTheme_CV.pdf",
+          "size": 93021,
+          "git_blob_sha": "131580b1330b83cb15ef3511cfd72f8044910486"
+        },
+        {
+          "path": "examples/John_Doe_InkTheme_CV.yaml",
+          "size": 12027,
+          "git_blob_sha": "a35229a016a72504e176da13e1034da83f3890eb"
+        },
+        {
+          "path": "examples/John_Doe_ModerncvTheme_CV.pdf",
+          "size": 91886,
+          "git_blob_sha": "c12594fd67344bbc8b579f8fe4faf6467c91d50c"
+        },
+        {
+          "path": "examples/John_Doe_ModerncvTheme_CV.yaml",
+          "size": 11982,
+          "git_blob_sha": "6cbac187391a80b2d81564708b5c000e746d6e5e"
+        },
+        {
+          "path": "examples/John_Doe_OpalTheme_CV.pdf",
+          "size": 105511,
+          "git_blob_sha": "1278869816ffe8cab4d19be5f74b06b5fc2850ef"
+        },
+        {
+          "path": "examples/John_Doe_OpalTheme_CV.yaml",
+          "size": 11995,
+          "git_blob_sha": "d661a1e75426f220d62da88f9ef5aed8b522d6c8"
+        },
+        {
+          "path": "examples/John_Doe_Sb2novTheme_CV.pdf",
+          "size": 88949,
+          "git_blob_sha": "f5c22ab83b6efe8e38e9e9f90a0839906a8cedc0"
+        },
+        {
+          "path": "examples/John_Doe_Sb2novTheme_CV.yaml",
+          "size": 12126,
+          "git_blob_sha": "d13263c9908e0ac9be782a8466f2150e800ec58e"
+        }
+      ]
+    },
+    {
+      "repo": "LingyiChen-AI/JadeAI",
+      "folder": "jadeai",
+      "commit": "02388edf65e0eed01a14fe3a6c4b6be52664b6db",
+      "license": "Apache-2.0",
+      "kind": "visual-source-reference",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11357,
+          "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "README.md",
+          "size": 25024,
+          "git_blob_sha": "7bd101e23670c3f045ff907cf291a59771013877"
+        },
+        {
+          "path": "images/template-list.png",
+          "size": 577847,
+          "git_blob_sha": "eb9f248c7b78368d8b122036dde0e95ad5e82a86"
+        },
+        {
+          "path": "src/components/preview/templates/academic.tsx",
+          "size": 10979,
+          "git_blob_sha": "92d325a9834e6750bc4785a227091ad54859e192"
+        },
+        {
+          "path": "src/components/preview/templates/ats.tsx",
+          "size": 10512,
+          "git_blob_sha": "2cd3d81bd193dc8631271c3dd9885ff83fd31934"
+        },
+        {
+          "path": "src/components/preview/templates/classic.tsx",
+          "size": 10725,
+          "git_blob_sha": "8f9751f2951437a373d541daa9230321655b5327"
+        },
+        {
+          "path": "src/components/preview/templates/clean.tsx",
+          "size": 11444,
+          "git_blob_sha": "8a3125ee6c5b3ab7bd7208f2ebf997b62ce6e066"
+        },
+        {
+          "path": "src/components/preview/templates/coder.tsx",
+          "size": 19343,
+          "git_blob_sha": "7ab37eb9022fdf880730a2eaf3a9c23a6b79f652"
+        },
+        {
+          "path": "src/components/preview/templates/creative.tsx",
+          "size": 13620,
+          "git_blob_sha": "99caefc2bb766fc82c4d52755110c5e102362e48"
+        },
+        {
+          "path": "src/components/preview/templates/developer.tsx",
+          "size": 12006,
+          "git_blob_sha": "4e46c4604c3e116383ca850d32ef93dd4d33a1ea"
+        },
+        {
+          "path": "src/components/preview/templates/engineer.tsx",
+          "size": 15229,
+          "git_blob_sha": "031651e723b84e74d48383d5dc41329d2aafb991"
+        },
+        {
+          "path": "src/components/preview/templates/finance.tsx",
+          "size": 11180,
+          "git_blob_sha": "e35ec472ad88ade7ea69f3762964d6d9716f2531"
+        },
+        {
+          "path": "src/components/preview/templates/minimal.tsx",
+          "size": 9845,
+          "git_blob_sha": "ad6a753e205735827239bcdde8651322f50600cb"
+        },
+        {
+          "path": "src/components/preview/templates/modern.tsx",
+          "size": 12145,
+          "git_blob_sha": "8e633f84748a83a03eaaa119847c8bb21257394c"
+        },
+        {
+          "path": "src/components/preview/templates/professional.tsx",
+          "size": 11362,
+          "git_blob_sha": "95e1ad60b1939c75bdde2b099023ffea0adb970c"
+        },
+        {
+          "path": "src/components/preview/templates/sidebar.tsx",
+          "size": 17995,
+          "git_blob_sha": "d002c8e3040c7feed18228d47aae1ab2b6353fdc"
+        },
+        {
+          "path": "src/components/preview/templates/two-column.tsx",
+          "size": 17387,
+          "git_blob_sha": "9531bd5e4a38a9b43bbb80d77b67de0b9073b766"
+        }
+      ]
+    },
+    {
+      "repo": "devcelio/resume-template",
+      "folder": "devcelio-resume-template",
+      "commit": "6aa0ea072fd5099d5756baa197a0de2c2b86fe2f",
+      "license": "Apache-2.0",
+      "kind": "latex-source",
+      "files": [
+        {
+          "path": "LICENSE.md",
+          "size": 11347,
+          "git_blob_sha": "89be0cd18d99c975817b34c32919eed04f246a75"
+        },
+        {
+          "path": "README.md",
+          "size": 2966,
+          "git_blob_sha": "9879179ab77213d3c16414b6ea6cfc90547e36cd"
+        },
+        {
+          "path": "resumes/en/README.md",
+          "size": 6070,
+          "git_blob_sha": "561b8801a88e39ea13c7bb684ac4ac02c3696ccb"
+        },
+        {
+          "path": "resumes/en/resume.tex",
+          "size": 6166,
+          "git_blob_sha": "79e34fb710ec03733bbe75bc376f9dc1868b42e3"
+        }
+      ]
+    },
+    {
+      "repo": "mmmlllnnn/ResumeCollection",
+      "folder": "resume-collection",
+      "commit": "56a18c26dd8d6ecd60df80b7dd8261b78dd70998",
+      "license": "MIT",
+      "kind": "word",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1060,
+          "git_blob_sha": "047b55c15b40cc62dfcc5df152963080fa629491"
+        },
+        {
+          "path": "README.md",
+          "size": 23028,
+          "git_blob_sha": "fd83f7c838a1a936582270db1f6d9ad3b0ef1aa0"
+        },
+        {
+          "path": "1.中文简历/002/002.jpg",
+          "size": 364718,
+          "git_blob_sha": "5ef5749770d551c0d05f2df183ede3f74a667171"
+        },
+        {
+          "path": "1.中文简历/002/简约风求职简历模板.docx",
+          "size": 130773,
+          "git_blob_sha": "018b47aaad7276bb3a2c2d2a2112fa5c37130fbf"
+        },
+        {
+          "path": "1.中文简历/023/023.jpg",
+          "size": 409678,
+          "git_blob_sha": "77becc3ddfca6a6d48e2d3625510cd4dad59e549"
+        },
+        {
+          "path": "1.中文简历/023/专为工程师设计的技术简历模板.docx",
+          "size": 213167,
+          "git_blob_sha": "d1c643dc25b2c2da30a5665d1951cda8d2e21902"
+        },
+        {
+          "path": "1.中文简历/069/069.jpg",
+          "size": 360998,
+          "git_blob_sha": "3269a61689d0c94556e246b131d804deee808789"
+        },
+        {
+          "path": "1.中文简历/069/酒红色应届生免费简历模板.docx",
+          "size": 211898,
+          "git_blob_sha": "9437fae37006e77695bcbc134b3347ee68ba0a9b"
+        },
+        {
+          "path": "1.中文简历/092/092.jpg",
+          "size": 285047,
+          "git_blob_sha": "edb6b954f15db457c78e72161697b9d00195eef6"
+        },
+        {
+          "path": "1.中文简历/092/实习生免费求职简历模板.docx",
+          "size": 184081,
+          "git_blob_sha": "32d78c1cc988eda2a92387654c168c7a3b456410"
+        },
+        {
+          "path": "1.中文简历/100/100.jpg",
+          "size": 318368,
+          "git_blob_sha": "4abd00716320e017dfdaf802343d6963dc6a84aa"
+        },
+        {
+          "path": "1.中文简历/100/大学生免费求职简历模板.docx",
+          "size": 138795,
+          "git_blob_sha": "71cd27ac181dd55223215da8259d418633a0bc97"
+        },
+        {
+          "path": "1.中文简历/112/112.jpg",
+          "size": 322602,
+          "git_blob_sha": "86b68257de30126b138e9cb649b20f4e3bc7104a"
+        },
+        {
+          "path": "1.中文简历/112/互联网软件开发工程师免费简历模板.docx",
+          "size": 320303,
+          "git_blob_sha": "ee679812898f6231ab1b9d4caea1edb2c06092a1"
+        },
+        {
+          "path": "1.中文简历/135/135.jpg",
+          "size": 295318,
+          "git_blob_sha": "c789329f19be10c102d2c28f511410bde57e0215"
+        },
+        {
+          "path": "1.中文简历/135/数据分析实习生免费简历模板.docx",
+          "size": 65126,
+          "git_blob_sha": "a73bf91cc3c2f3f7fa1d282bae8ced89c1ff863c"
+        },
+        {
+          "path": "1.中文简历/155/155.jpg",
+          "size": 245588,
+          "git_blob_sha": "2b14046acab062f218266d202519a4f847ed0372"
+        },
+        {
+          "path": "1.中文简历/155/应届生免费简历模板.docx",
+          "size": 303624,
+          "git_blob_sha": "1a047e0cc360177f39e78c4ec9b712f4135b5856"
+        },
+        {
+          "path": "1.中文简历/177/177.jpg",
+          "size": 346778,
+          "git_blob_sha": "c97739514f5983effd8c50d33c4f0bee3272e002"
+        },
+        {
+          "path": "1.中文简历/177/实习生创意免费简历模板.docx",
+          "size": 84965,
+          "git_blob_sha": "8d3f17ffa80ca030e7a4829dbb9228345ee6e878"
+        }
+      ]
+    },
+    {
+      "repo": "LimHyungTae/Awesome-PhD-CV",
+      "folder": "awesome-phd-cv",
+      "commit": "01c4a6773b6e6b96c5029bf533a52a79326d1888",
+      "license": "Per-template: MIT / Apache-2.0 / CC BY-SA 4.0 (upstream README)",
+      "kind": "latex-pdf-reference",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 8906,
+          "git_blob_sha": "beea868d95a7b19f069d24d8338bb35790a24eaf"
+        },
+        {
+          "path": "GUIDELINES.md",
+          "size": 7770,
+          "git_blob_sha": "5346a1ad8f3945775dc4b5ae04e2a12ff0882e9a"
+        },
+        {
+          "path": "assets/deedy-preview.png",
+          "size": 178432,
+          "git_blob_sha": "c887fd95b14fdffe0b48c44f00f82d982a16ea1f"
+        },
+        {
+          "path": "assets/jakes-preview.png",
+          "size": 146037,
+          "git_blob_sha": "f929f8864e02247db820bed69a0b65ddae4e507f"
+        },
+        {
+          "path": "assets/research-cv-preview.png",
+          "size": 79271,
+          "git_blob_sha": "fb9d6fa7baf7cbba80532dd5c913cab7829521af"
+        },
+        {
+          "path": "jakes-format/resume.pdf",
+          "size": 167776,
+          "git_blob_sha": "6e09ca8bd799ef7b150d37ed225ed441f9977b10"
+        },
+        {
+          "path": "jakes-format/resume.tex",
+          "size": 10256,
+          "git_blob_sha": "4aeb22e71c2405690c012096b5296dd02d70b7a7"
+        },
+        {
+          "path": "deedy-format/deedy-resume-openfont.cls",
+          "size": 2839,
+          "git_blob_sha": "0fda71c8d9023c3b80243ac87a33f523c971f208"
+        },
+        {
+          "path": "deedy-format/resume.pdf",
+          "size": 71317,
+          "git_blob_sha": "1c11732dc9efea8f1f5022378483858eda4b71ba"
+        },
+        {
+          "path": "deedy-format/resume.tex",
+          "size": 13508,
+          "git_blob_sha": "e13dd5d9ada6f1b49657878409dee602ec012a49"
+        },
+        {
+          "path": "research-cv/IEEETran.bst",
+          "size": 57316,
+          "git_blob_sha": "96f8f480a34eb94fb0c189a5f43bacbba6a380aa"
+        },
+        {
+          "path": "research-cv/awesome-cv.cls",
+          "size": 32614,
+          "git_blob_sha": "a8ea89b3d6e2b1d97414a0ae305d2a12388be606"
+        },
+        {
+          "path": "research-cv/cv.pdf",
+          "size": 88779,
+          "git_blob_sha": "a22b075de127d38776a07c9225a890ec8ac06972"
+        },
+        {
+          "path": "research-cv/cv.tex",
+          "size": 6042,
+          "git_blob_sha": "96e7eb9620b76e5868ecb1873ae7cc23ed415d68"
+        },
+        {
+          "path": "research-cv/cv/aboutme.tex",
+          "size": 6102,
+          "git_blob_sha": "2741b56850a139230c56fd07536aa77b6970b3f9"
+        },
+        {
+          "path": "research-cv/cv/certificates.tex",
+          "size": 1736,
+          "git_blob_sha": "3a2b9b9d0f64143ff3461efd08b8852c442ea47a"
+        },
+        {
+          "path": "research-cv/cv/committees.tex",
+          "size": 1676,
+          "git_blob_sha": "80305e7da8572a9294f4ff9f9711655511481079"
+        },
+        {
+          "path": "research-cv/cv/education.tex",
+          "size": 2658,
+          "git_blob_sha": "e56c8b638412f2ceecafbd538b4dfd5de80893b0"
+        },
+        {
+          "path": "research-cv/cv/honors.tex",
+          "size": 4514,
+          "git_blob_sha": "cffa3f963e6a126d61fcd2b3cfcdd3d74d263292"
+        },
+        {
+          "path": "research-cv/cv/presentation.tex",
+          "size": 1407,
+          "git_blob_sha": "99708555ccf619de87c2c0e3ea16e79a6bce22b2"
+        },
+        {
+          "path": "research-cv/cv/publication_conf.tex",
+          "size": 8627,
+          "git_blob_sha": "b3e323f0bb0cad4b8c950b7cd23ea705d754d152"
+        },
+        {
+          "path": "research-cv/cv/publication_journals.tex",
+          "size": 6257,
+          "git_blob_sha": "a49cae0eac06d1f68036c0558ee887856ef84096"
+        },
+        {
+          "path": "research-cv/cv/publications.tex",
+          "size": 1294,
+          "git_blob_sha": "adbf3b5ab949d640e87a7b7e679b26c0c758f823"
+        },
+        {
+          "path": "research-cv/cv/ref.bib",
+          "size": 11611,
+          "git_blob_sha": "a9256a6a1dba9de6a657e1dd4a15f10553fe5591"
+        },
+        {
+          "path": "research-cv/cv/research_project_experience.tex",
+          "size": 8800,
+          "git_blob_sha": "ca0cdd4768130b1fc71b991c8249641ca16a404b"
+        },
+        {
+          "path": "research-cv/cv/skills.tex",
+          "size": 1237,
+          "git_blob_sha": "6eebc68df030da27e450ae4b18ed60c32f51efd4"
+        },
+        {
+          "path": "research-cv/cv/teaching.tex",
+          "size": 2679,
+          "git_blob_sha": "45797aa791c1228b6b200832a7c266e3b6f872a8"
+        },
+        {
+          "path": "research-cv/cv/work_experience.tex",
+          "size": 3469,
+          "git_blob_sha": "1a2fe435ac7f31506ad90db3cae8db0c34c13caf"
+        },
+        {
+          "path": "research-cv/cv/writing.tex",
+          "size": 1226,
+          "git_blob_sha": "7817c7546bffab4aac4cd78f011098a0973731e1"
+        }
+      ]
+    },
+    {
+      "repo": "adongwanai/LLM-Resume-Template",
+      "folder": "llm-resume-template",
+      "commit": "42e52b93087fc77b93dfeb32a23302a89782d1c0",
+      "license": "CC BY 4.0 (upstream README)",
+      "kind": "latex-pdf-reference",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 14680,
+          "git_blob_sha": "91004cdf599eb50e4339716113f5519685100321"
+        },
+        {
+          "path": "CONTENT-GUIDE.md",
+          "size": 10635,
+          "git_blob_sha": "655e3be207cbf72d97630c9cfb51d5b8659a9866"
+        },
+        {
+          "path": "resume-agent.tex",
+          "size": 7043,
+          "git_blob_sha": "9c09f385ae019b05ce97f8ac774e2f184b737199"
+        },
+        {
+          "path": "resume-model.tex",
+          "size": 10694,
+          "git_blob_sha": "1d9bcaa80a16d81252968069c51cb79fba0d8a8c"
+        },
+        {
+          "path": "resume-zh.tex",
+          "size": 12752,
+          "git_blob_sha": "8cc64c1c70c0c79ee6faa4cea2426f3d620ed5e8"
+        },
+        {
+          "path": "resume.cls",
+          "size": 13271,
+          "git_blob_sha": "5661bb95cf2e9aa2f8bd3b72a5b5d996b6aee868"
+        },
+        {
+          "path": "阿东玩AI-大模型简历模板.pdf",
+          "size": 181763,
+          "git_blob_sha": "da649d055b63bec694af0c3ff5b829e123e2be28"
+        },
+        {
+          "path": "fontawesome5/fontawesome5.sty",
+          "size": 278532,
+          "git_blob_sha": "0f4d09db6082f51f52a6fb155a81c2d88ce0ae12"
+        }
+      ]
+    },
+    {
+      "repo": "MLNLP-World/Academic-Resume-Template",
+      "folder": "academic-resume-template",
+      "commit": "11f74bf4535321dd34f2cdd28a3eaa3c4b409385",
+      "license": "README states free download/use; no standalone license file",
+      "kind": "word-personal-use",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 4973,
+          "git_blob_sha": "1a6e456d8dfedb82be85b661e379d020de31ec32"
+        },
+        {
+          "path": "template/word/学术简历中文版.docx",
+          "size": 116034,
+          "git_blob_sha": "b6b356ce7c9b54bfe12d6c15c08a75b983b76c0c"
+        },
+        {
+          "path": "template/word/学术简历中文版2.docx",
+          "size": 84408,
+          "git_blob_sha": "cf65a0366f0ea816b557b7c201eb2dc98fa6ce96"
+        },
+        {
+          "path": "template/word/学术简历中文版黑白.docx",
+          "size": 119704,
+          "git_blob_sha": "c7ef3ff7979fbae7398c11ac43d55f7f736bab3f"
+        },
+        {
+          "path": "template/word/学术简历英文版.docx",
+          "size": 116342,
+          "git_blob_sha": "396a8c24012af3f54d152cba1004bd200feb3dbf"
+        },
+        {
+          "path": "template/word/学术简历英文版黑白.docx",
+          "size": 119868,
+          "git_blob_sha": "55e2a9f9c97be0ac2391d6c0c8b6b6356ca774d5"
+        }
+      ]
+    },
+    {
+      "repo": "HICV-CN/hicv-word-resume-templates",
+      "folder": "hicv-word-resume-templates",
+      "commit": "9e77a5a8a5a9bcb9be83215b13ac3be499d129d6",
+      "license": "HICV Word Resume Template License: source attribution; non-commercial template distribution",
+      "kind": "word",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 557,
+          "git_blob_sha": "3001e0a41348ee1057ccd863c48afee27fcb0db6"
+        },
+        {
+          "path": "README.md",
+          "size": 17276,
+          "git_blob_sha": "eedc484e23594c5ba44fdb18d645379dc56d6e4c"
+        },
+        {
+          "path": "templates/02_简约简历/单页/单页020-简约灰.docx",
+          "size": 153528,
+          "git_blob_sha": "9d6874a8d99b1fe1fdf07603f8b61b74ebb63919"
+        },
+        {
+          "path": "templates/02_简约简历/单页/单页027-极简无照片.docx",
+          "size": 17763,
+          "git_blob_sha": "fc4a57e6b95238907f1335f5b323d140c89bf28b"
+        },
+        {
+          "path": "templates/02_简约简历/单页/单页034-简约蓝.docx",
+          "size": 82897,
+          "git_blob_sha": "9915d3ba057d2a523899f33841e8ccea255ea6a4"
+        },
+        {
+          "path": "templates/05_简约优雅/简约单页02.docx",
+          "size": 74924,
+          "git_blob_sha": "555241fc3c24d1034b157123470a930ffcada6b6"
+        },
+        {
+          "path": "templates/05_简约优雅/简约单页14.docx",
+          "size": 72599,
+          "git_blob_sha": "2c9d551f8cf8cf7b25536ba0e172a785f26337ea"
+        },
+        {
+          "path": "templates/08_职业风格/应聘电子工程师岗位简历模板.docx",
+          "size": 216222,
+          "git_blob_sha": "80b033de736344ce3ca0f6e999c1a603072a9805"
+        },
+        {
+          "path": "templates/08_职业风格/应聘软件工程师岗位简历模板.docx",
+          "size": 233968,
+          "git_blob_sha": "e9496f5ab6cc6ed60db2dbe0bed1e668cb10d1d9"
+        },
+        {
+          "path": "templates/08_职业风格/机械类实习小容量模版（无实习经历，无照片）.docx",
+          "size": 10175,
+          "git_blob_sha": "b0cc0581aa82345e3eff4650e5446e59910f54e0"
+        },
+        {
+          "path": "templates/09_行业专属/应届生简历模板.docx",
+          "size": 94409,
+          "git_blob_sha": "f43bdcae44493d1e33fa594b81b114bba86bb298"
+        },
+        {
+          "path": "templates/09_行业专属/营销实习-单页113.docx",
+          "size": 72647,
+          "git_blob_sha": "f896f9ab7e230b117160c539162f40b183ce30e3"
+        },
+        {
+          "path": "templates/11_英文简历/英文简历-单页10.docx",
+          "size": 50000,
+          "git_blob_sha": "02e63081e6c9efe59aee6e27bb259dd83879631a"
+        },
+        {
+          "path": "templates/12_研究生复试/复试单页001.docx",
+          "size": 98289,
+          "git_blob_sha": "b8587f5e150c11bc731f6653ac73b9597bd5caa3"
+        },
+        {
+          "path": "templates/12_研究生复试/复试单页017-英文.docx",
+          "size": 90220,
+          "git_blob_sha": "50887ad20e5a54530ea0cdedff25295b256442a2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2745 @@
+{
+  "version": 1,
+  "purpose_values": [
+    "campus",
+    "internship",
+    "tech",
+    "ai",
+    "engineering",
+    "research",
+    "graduate",
+    "international",
+    "business",
+    "creative",
+    "general",
+    "internet",
+    "state-owned",
+    "research-institute"
+  ],
+  "style_values": [
+    "minimal",
+    "professional",
+    "classic",
+    "modern",
+    "academic",
+    "creative",
+    "colorful"
+  ],
+  "templates": [
+    {
+      "id": "basic-typst",
+      "source": "basic-typst-resume-template",
+      "name": "Basic Resume · 简洁技术型",
+      "asset": "basic-typst-resume-template/template/main.typ",
+      "preview": "basic-typst-resume-template/example-resume.pdf",
+      "route": "builtin",
+      "purposes": [
+        "campus",
+        "internship",
+        "tech",
+        "engineering",
+        "general",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 5,
+      "note": "当前已有中文 A4 可编辑 Word 母版实现。",
+      "sample_pages": 1,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "reactive-azurill",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · azurill（简明双栏）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/azurill.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/azurill.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "campus",
+        "business",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "professional",
+        "minimal"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-bronzor",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · bronzor（蓝线经典）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/bronzor.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/bronzor.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "tech",
+        "general",
+        "business",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional",
+        "minimal"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-chikorita",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · chikorita（酒红右侧栏）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/chikorita.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/chikorita.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful",
+        "creative"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-ditgar",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · ditgar（紫色左侧栏）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/ditgar.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/ditgar.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-ditto",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · ditto（暖色页眉）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/ditto.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/ditto.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "creative",
+        "engineering",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "creative",
+        "colorful"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-gengar",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · gengar（酒红侧栏）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/gengar.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/gengar.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-glalie",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · glalie（绿色侧栏）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/glalie.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/glalie.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "creative",
+        "colorful"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-kakuna",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · kakuna（居中经典）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/kakuna.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/kakuna.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "general",
+        "business",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-lapras",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · lapras（卡片分区）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/lapras.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/lapras.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-leafish",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · leafish（淡蓝双栏）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/leafish.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/leafish.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-meowth",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · meowth（细线暖色）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/meowth.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/meowth.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "general",
+        "business",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-onyx",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · onyx（黑白简洁）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/onyx.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/onyx.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "tech",
+        "general",
+        "business",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-persian",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · persian（现代蓝线）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/persian.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/persian.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-pikachu",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · pikachu（左栏与彩色页眉）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/pikachu.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/pikachu.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful",
+        "creative"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-porygon",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · porygon（横线色块）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/porygon.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/porygon.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-rhyhorn",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · rhyhorn（蓝色工程型）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/rhyhorn.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/rhyhorn.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "engineering",
+        "tech",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "professional",
+        "modern",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-scizor",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · scizor（黑白商务）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/scizor.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/scizor.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "reactive-smeargle",
+      "source": "reactive-resume",
+      "name": "Reactive Resume · smeargle（衬线经典）",
+      "asset": "reactive-resume/apps/web/public/templates/jpg/smeargle.jpg",
+      "preview": "reactive-resume/apps/web/public/templates/jpg/smeargle.jpg",
+      "route": "visual-reference",
+      "purposes": [
+        "business",
+        "research",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "官方样式预览图。需先复刻成原生可编辑 Word，使用候选人自己的数据和可公开图片。",
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "awesome-cv-resume",
+      "source": "awesome-cv",
+      "name": "Awesome-CV · 专业求职",
+      "asset": "awesome-cv/examples/resume.tex",
+      "preview": "awesome-cv/examples/resume.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "international",
+        "business",
+        "campus",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "professional",
+        "classic",
+        "modern"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "optional",
+      "priority": 3,
+      "note": "LaTeX 源码与样例 PDF。以样例作为参考重建可编辑母版。",
+      "sample_pages": 3,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "awesome-cv-academic",
+      "source": "awesome-cv",
+      "name": "Awesome-CV · 学术履历",
+      "asset": "awesome-cv/examples/cv.tex",
+      "preview": "awesome-cv/examples/cv.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "research",
+        "graduate",
+        "international",
+        "engineering",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "optional",
+      "priority": 3,
+      "note": "适合成果较多的学术和研究型履历。",
+      "sample_pages": 5,
+      "reference_text_extractable": true,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "rendercv-classic",
+      "source": "rendercv",
+      "name": "RenderCV · Classic",
+      "asset": "rendercv/examples/John_Doe_ClassicTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_ClassicTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "general",
+        "campus",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "blue",
+      "sample_pages": 2,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-ember",
+      "source": "rendercv",
+      "name": "RenderCV · Ember",
+      "asset": "rendercv/examples/John_Doe_EmberTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_EmberTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "general",
+        "business",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "red",
+      "sample_pages": 2,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-engineeringclassic",
+      "source": "rendercv",
+      "name": "RenderCV · Engineeringclassic",
+      "asset": "rendercv/examples/John_Doe_EngineeringclassicTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_EngineeringclassicTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "campus",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "blue",
+      "sample_pages": 3,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-engineeringresumes",
+      "source": "rendercv",
+      "name": "RenderCV · Engineeringresumes",
+      "asset": "rendercv/examples/John_Doe_EngineeringresumesTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_EngineeringresumesTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "campus",
+        "internship",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "mono",
+      "sample_pages": 3,
+      "reference_text_extractable": true,
+      "family": "rendercv-monochrome-tech"
+    },
+    {
+      "id": "rendercv-harvard",
+      "source": "rendercv",
+      "name": "RenderCV · Harvard",
+      "asset": "rendercv/examples/John_Doe_HarvardTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_HarvardTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "research",
+        "graduate",
+        "international",
+        "business",
+        "state-owned",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "classic",
+        "minimal"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "mono",
+      "sample_pages": 2,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-ink",
+      "source": "rendercv",
+      "name": "RenderCV · Ink",
+      "asset": "rendercv/examples/John_Doe_InkTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_InkTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "research",
+        "general",
+        "international",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "purple",
+      "sample_pages": 2,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-moderncv",
+      "source": "rendercv",
+      "name": "RenderCV · Moderncv",
+      "asset": "rendercv/examples/John_Doe_ModerncvTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_ModerncvTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "engineering",
+        "business",
+        "general",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "blue",
+      "sample_pages": 3,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-opal",
+      "source": "rendercv",
+      "name": "RenderCV · Opal",
+      "asset": "rendercv/examples/John_Doe_OpalTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_OpalTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "general",
+        "business",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "green",
+      "sample_pages": 3,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "rendercv-sb2nov",
+      "source": "rendercv",
+      "name": "RenderCV · Sb2nov",
+      "asset": "rendercv/examples/John_Doe_Sb2novTheme_CV.yaml",
+      "preview": "rendercv/examples/John_Doe_Sb2novTheme_CV.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "campus",
+        "internship",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "样例 PDF 可查看实际版式，YAML 保留源数据。",
+      "color": "mono",
+      "sample_pages": 3,
+      "reference_text_extractable": true,
+      "family": "rendercv-monochrome-tech"
+    },
+    {
+      "id": "jade-academic",
+      "source": "jadeai",
+      "name": "JadeAI · academic",
+      "asset": "jadeai/src/components/preview/templates/academic.tsx",
+      "preview": "jadeai/previews/academic.png",
+      "route": "component-reference",
+      "purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview",
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "jade-ats",
+      "source": "jadeai",
+      "name": "JadeAI · ats",
+      "asset": "jadeai/src/components/preview/templates/ats.tsx",
+      "preview": "jadeai/previews/ats.png",
+      "route": "component-reference",
+      "purposes": [
+        "campus",
+        "internship",
+        "tech",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "jade-classic",
+      "source": "jadeai",
+      "name": "JadeAI · classic",
+      "asset": "jadeai/src/components/preview/templates/classic.tsx",
+      "preview": "jadeai/previews/classic.png",
+      "route": "component-reference",
+      "purposes": [
+        "general",
+        "campus",
+        "business",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "jade-clean",
+      "source": "jadeai",
+      "name": "JadeAI · clean",
+      "asset": "jadeai/src/components/preview/templates/clean.tsx",
+      "preview": "jadeai/images/template-list.png",
+      "route": "component-reference",
+      "purposes": [
+        "campus",
+        "tech",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "unknown",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "unknown",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "official gallery overview; selected component source supplies layout details"
+    },
+    {
+      "id": "jade-coder",
+      "source": "jadeai",
+      "name": "JadeAI · coder",
+      "asset": "jadeai/src/components/preview/templates/coder.tsx",
+      "preview": "jadeai/images/template-list.png",
+      "route": "component-reference",
+      "purposes": [
+        "tech",
+        "ai",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "unknown",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "unknown",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "official gallery overview; selected component source supplies layout details"
+    },
+    {
+      "id": "jade-creative",
+      "source": "jadeai",
+      "name": "JadeAI · creative",
+      "asset": "jadeai/src/components/preview/templates/creative.tsx",
+      "preview": "jadeai/previews/creative.png",
+      "route": "component-reference",
+      "purposes": [
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "creative",
+        "modern",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "jade-developer",
+      "source": "jadeai",
+      "name": "JadeAI · developer",
+      "asset": "jadeai/src/components/preview/templates/developer.tsx",
+      "preview": "jadeai/images/template-list.png",
+      "route": "component-reference",
+      "purposes": [
+        "tech",
+        "ai",
+        "campus",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "unknown",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "unknown",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "official gallery overview; selected component source supplies layout details"
+    },
+    {
+      "id": "jade-engineer",
+      "source": "jadeai",
+      "name": "JadeAI · engineer",
+      "asset": "jadeai/src/components/preview/templates/engineer.tsx",
+      "preview": "jadeai/images/template-list.png",
+      "route": "component-reference",
+      "purposes": [
+        "engineering",
+        "tech",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "professional",
+        "modern"
+      ],
+      "layout": "unknown",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "unknown",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "official gallery overview; selected component source supplies layout details"
+    },
+    {
+      "id": "jade-finance",
+      "source": "jadeai",
+      "name": "JadeAI · finance",
+      "asset": "jadeai/src/components/preview/templates/finance.tsx",
+      "preview": "jadeai/images/template-list.png",
+      "route": "component-reference",
+      "purposes": [
+        "business",
+        "campus",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "professional",
+        "classic"
+      ],
+      "layout": "unknown",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "unknown",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "official gallery overview; selected component source supplies layout details"
+    },
+    {
+      "id": "jade-minimal",
+      "source": "jadeai",
+      "name": "JadeAI · minimal",
+      "asset": "jadeai/src/components/preview/templates/minimal.tsx",
+      "preview": "jadeai/previews/minimal.png",
+      "route": "component-reference",
+      "purposes": [
+        "campus",
+        "tech",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "jade-modern",
+      "source": "jadeai",
+      "name": "JadeAI · modern",
+      "asset": "jadeai/src/components/preview/templates/modern.tsx",
+      "preview": "jadeai/previews/modern.png",
+      "route": "component-reference",
+      "purposes": [
+        "general",
+        "business",
+        "creative",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "jade-professional",
+      "source": "jadeai",
+      "name": "JadeAI · professional",
+      "asset": "jadeai/src/components/preview/templates/professional.tsx",
+      "preview": "jadeai/previews/professional.png",
+      "route": "component-reference",
+      "purposes": [
+        "general",
+        "business",
+        "campus",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "jade-sidebar",
+      "source": "jadeai",
+      "name": "JadeAI · sidebar",
+      "asset": "jadeai/src/components/preview/templates/sidebar.tsx",
+      "preview": "jadeai/images/template-list.png",
+      "route": "component-reference",
+      "purposes": [
+        "creative",
+        "business",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "creative"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "unknown",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "official gallery overview; selected component source supplies layout details"
+    },
+    {
+      "id": "jade-two-column",
+      "source": "jadeai",
+      "name": "JadeAI · two-column",
+      "asset": "jadeai/src/components/preview/templates/two-column.tsx",
+      "preview": "jadeai/previews/two-column.png",
+      "route": "component-reference",
+      "purposes": [
+        "business",
+        "creative",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 1,
+      "note": "组件源码和官方模板总览用于设计参考，需另行建立可编辑 Word 版式。",
+      "preview_origin": "cropped official JadeAI gallery preview"
+    },
+    {
+      "id": "devcelio-resume",
+      "source": "devcelio-resume-template",
+      "name": "Devcelio · 英文技术简历",
+      "asset": "devcelio-resume-template/resumes/en/resume.tex",
+      "preview": null,
+      "route": "latex-source",
+      "purposes": [
+        "tech",
+        "engineering",
+        "international",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "none",
+      "priority": 2,
+      "note": "英文 LaTeX 模板，先生成样例 PDF 或根据源码制作对应 Word 母版。"
+    },
+    {
+      "id": "collection-100",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 大学生",
+      "asset": "resume-collection/1.中文简历/100/大学生免费求职简历模板.docx",
+      "preview": "resume-collection/1.中文简历/100/100.jpg",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-112",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 互联网开发",
+      "asset": "resume-collection/1.中文简历/112/互联网软件开发工程师免费简历模板.docx",
+      "preview": "resume-collection/1.中文简历/112/112.jpg",
+      "route": "docx",
+      "purposes": [
+        "tech",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "colorful",
+        "modern"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-135",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 数据分析",
+      "asset": "resume-collection/1.中文简历/135/数据分析实习生免费简历模板.docx",
+      "preview": "resume-collection/1.中文简历/135/135.jpg",
+      "route": "docx",
+      "purposes": [
+        "tech",
+        "internship",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "creative"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-155",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 清新应届",
+      "asset": "resume-collection/1.中文简历/155/应届生免费简历模板.docx",
+      "preview": "resume-collection/1.中文简历/155/155.jpg",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "creative",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-177",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 创意实习",
+      "asset": "resume-collection/1.中文简历/177/实习生创意免费简历模板.docx",
+      "preview": "resume-collection/1.中文简历/177/177.jpg",
+      "route": "docx",
+      "purposes": [
+        "internship",
+        "creative",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "creative"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 2,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-002",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 简约求职",
+      "asset": "resume-collection/1.中文简历/002/简约风求职简历模板.docx",
+      "preview": "resume-collection/1.中文简历/002/002.jpg",
+      "route": "docx",
+      "purposes": [
+        "general",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "classic",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "family": "ribbon-collection",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-023",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 工程技术",
+      "asset": "resume-collection/1.中文简历/023/专为工程师设计的技术简历模板.docx",
+      "preview": "resume-collection/1.中文简历/023/023.jpg",
+      "route": "docx",
+      "purposes": [
+        "engineering",
+        "tech",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-069",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 红色应届",
+      "asset": "resume-collection/1.中文简历/069/酒红色应届生免费简历模板.docx",
+      "preview": "resume-collection/1.中文简历/069/069.jpg",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "general",
+        "internet"
+      ],
+      "styles": [
+        "colorful",
+        "creative"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "collection-092",
+      "source": "resume-collection",
+      "name": "ResumeCollection · 蓝色实习",
+      "asset": "resume-collection/1.中文简历/092/实习生免费求职简历模板.docx",
+      "preview": "resume-collection/1.中文简历/092/092.jpg",
+      "route": "docx",
+      "purposes": [
+        "internship",
+        "campus",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "colorful"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 0,
+      "note": "源样例含头像及部分网站标识；使用前逐项检查样例内容、图形及必要的来源署名，适合明确选择装饰风格时参考。",
+      "review_required": true,
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preview_origin": "upstream JPG template preview"
+    },
+    {
+      "id": "phd-jakes",
+      "source": "awesome-phd-cv",
+      "name": "Awesome-PhD-CV · Jake 单页技术简历",
+      "asset": "awesome-phd-cv/jakes-format/resume.tex",
+      "preview": "awesome-phd-cv/jakes-format/resume.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "engineering",
+        "international",
+        "campus",
+        "internship",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "上游 README 将该变体标为 MIT。",
+      "sample_pages": 1,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "phd-deedy",
+      "source": "awesome-phd-cv",
+      "name": "Awesome-PhD-CV · Deedy 双栏",
+      "asset": "awesome-phd-cv/deedy-format/resume.tex",
+      "preview": "awesome-phd-cv/deedy-format/resume.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "tech",
+        "international",
+        "engineering",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "double",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "high"
+      ],
+      "photo": "none",
+      "priority": 2,
+      "note": "上游 README 将该变体标为 Apache-2.0。部分编译资源可从原仓库获取。",
+      "sample_pages": 1,
+      "reference_text_extractable": true
+    },
+    {
+      "id": "phd-research",
+      "source": "awesome-phd-cv",
+      "name": "Awesome-PhD-CV · 研究型学术 CV",
+      "asset": "awesome-phd-cv/research-cv/cv.tex",
+      "preview": "awesome-phd-cv/research-cv/cv.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "research",
+        "graduate",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "high"
+      ],
+      "photo": "optional",
+      "priority": 3,
+      "note": "多页科研履历示例。上游 README 列出 Awesome-CV 变体 CC BY-SA 4.0，原示例图形作为 PDF 预览中的参考。",
+      "sample_pages": 7,
+      "reference_text_extractable": true,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "llm-model",
+      "source": "llm-resume-template",
+      "name": "LLM Resume · 大模型算法工程师",
+      "asset": "llm-resume-template/resume-model.tex",
+      "preview": "llm-resume-template/阿东玩AI-大模型简历模板.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "ai",
+        "tech",
+        "research",
+        "campus",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "CC BY 4.0，保留作者署名及许可来源。共同样例 PDF 用于版式参考。",
+      "family": "llm-resume",
+      "sample_pages": 3,
+      "reference_text_extractable": true,
+      "preferred_purposes": [
+        "ai"
+      ]
+    },
+    {
+      "id": "llm-agent",
+      "source": "llm-resume-template",
+      "name": "LLM Resume · Agent / RAG 工程方向",
+      "asset": "llm-resume-template/resume-agent.tex",
+      "preview": "llm-resume-template/阿东玩AI-大模型简历模板.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "ai",
+        "tech",
+        "engineering",
+        "campus",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "CC BY 4.0，保留作者署名及许可来源。共同样例 PDF 用于版式参考。",
+      "family": "llm-resume",
+      "sample_pages": 3,
+      "reference_text_extractable": true,
+      "preferred_purposes": [
+        "ai"
+      ]
+    },
+    {
+      "id": "llm-zh",
+      "source": "llm-resume-template",
+      "name": "LLM Resume · 中文 AI 技术方向",
+      "asset": "llm-resume-template/resume-zh.tex",
+      "preview": "llm-resume-template/阿东玩AI-大模型简历模板.pdf",
+      "route": "pdf-reference",
+      "purposes": [
+        "ai",
+        "tech",
+        "campus",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "none",
+      "priority": 3,
+      "note": "CC BY 4.0，保留作者署名及许可来源。共同样例 PDF 用于版式参考。",
+      "family": "llm-resume",
+      "sample_pages": 3,
+      "reference_text_extractable": true,
+      "preferred_purposes": [
+        "ai"
+      ]
+    },
+    {
+      "id": "academic-zh-blue-left",
+      "source": "academic-resume-template",
+      "name": "MLNLP 学术简历 · 中文版左对齐蓝色",
+      "asset": "academic-resume-template/template/word/学术简历中文版.docx",
+      "preview": "academic-resume-template/previews/academic-zh-blue-left.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "上游 README 允许免费下载使用；个人模板应用保留来源记录。 预览中含示例头像，按用户的照片偏好调整。",
+      "color": "blue",
+      "family": "academic-zh-left",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "academic-zh-blue-center",
+      "source": "academic-resume-template",
+      "name": "MLNLP 学术简历 · 中文版居中蓝色",
+      "asset": "academic-resume-template/template/word/学术简历中文版2.docx",
+      "preview": "academic-resume-template/previews/academic-zh-blue-center.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "上游 README 允许免费下载使用；个人模板应用保留来源记录。 预览中含示例头像，按用户的照片偏好调整。",
+      "color": "blue",
+      "family": "academic-zh-center",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "academic-zh-mono",
+      "source": "academic-resume-template",
+      "name": "MLNLP 学术简历 · 中文版黑白",
+      "asset": "academic-resume-template/template/word/学术简历中文版黑白.docx",
+      "preview": "academic-resume-template/previews/academic-zh-mono.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "minimal",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "上游 README 允许免费下载使用；个人模板应用保留来源记录。 预览中含示例头像，按用户的照片偏好调整。",
+      "color": "mono",
+      "family": "academic-zh-left",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "academic-en-blue",
+      "source": "academic-resume-template",
+      "name": "MLNLP 学术简历 · 英文版蓝色",
+      "asset": "academic-resume-template/template/word/学术简历英文版.docx",
+      "preview": "academic-resume-template/previews/academic-en-blue.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "上游 README 允许免费下载使用；个人模板应用保留来源记录。 预览中含示例头像，按用户的照片偏好调整。",
+      "color": "blue",
+      "family": "academic-en",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "academic-en-mono",
+      "source": "academic-resume-template",
+      "name": "MLNLP 学术简历 · 英文版黑白",
+      "asset": "academic-resume-template/template/word/学术简历英文版黑白.docx",
+      "preview": "academic-resume-template/previews/academic-en-mono.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "minimal",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "上游 README 允许免费下载使用；个人模板应用保留来源记录。 预览中含示例头像，按用户的照片偏好调整。",
+      "color": "mono",
+      "family": "academic-en",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "hicv-gray-020",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 简约灰",
+      "asset": "hicv-word-resume-templates/templates/02_简约简历/单页/单页020-简约灰.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-gray-020.png",
+      "route": "docx",
+      "purposes": [
+        "general",
+        "campus",
+        "tech",
+        "state-owned"
+      ],
+      "styles": [
+        "professional",
+        "classic",
+        "minimal"
+      ],
+      "layout": "double",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "gray",
+      "family": "hicv-gray-card",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-minimal-027",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 极简无照片",
+      "asset": "hicv-word-resume-templates/templates/02_简约简历/单页/单页027-极简无照片.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-minimal-027.png",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "tech",
+        "internship",
+        "engineering",
+        "state-owned",
+        "research-institute",
+        "internet"
+      ],
+      "styles": [
+        "minimal",
+        "classic",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light",
+        "medium"
+      ],
+      "photo": "none",
+      "priority": 5,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "mono",
+      "family": "hicv-minimal",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 52,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-blue-034",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 简约蓝",
+      "asset": "hicv-word-resume-templates/templates/02_简约简历/单页/单页034-简约蓝.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-blue-034.png",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "internship",
+        "tech",
+        "general",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "blue",
+      "family": "hicv-blue-timeline",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-elegant-02",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 简约优雅 02",
+      "asset": "hicv-word-resume-templates/templates/05_简约优雅/简约单页02.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-elegant-02.png",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "business",
+        "general",
+        "state-owned",
+        "internet"
+      ],
+      "styles": [
+        "modern",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "blue",
+      "family": "hicv-blue-timeline",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-elegant-14",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 简约优雅 14",
+      "asset": "hicv-word-resume-templates/templates/05_简约优雅/简约单页14.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-elegant-14.png",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "business",
+        "general",
+        "state-owned"
+      ],
+      "styles": [
+        "modern",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "blue-gray",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-electronic-engineer",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 电子工程师",
+      "asset": "hicv-word-resume-templates/templates/08_职业风格/应聘电子工程师岗位简历模板.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-electronic-engineer.png",
+      "route": "docx",
+      "purposes": [
+        "engineering",
+        "campus",
+        "internship",
+        "state-owned",
+        "research-institute"
+      ],
+      "styles": [
+        "professional",
+        "minimal"
+      ],
+      "layout": "table",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 3,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "mono",
+      "sample_pages": 2,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 34,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-software-engineer",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 软件工程师",
+      "asset": "hicv-word-resume-templates/templates/08_职业风格/应聘软件工程师岗位简历模板.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-software-engineer.png",
+      "route": "docx",
+      "purposes": [
+        "tech",
+        "engineering",
+        "campus",
+        "internship",
+        "state-owned",
+        "research-institute"
+      ],
+      "styles": [
+        "professional",
+        "minimal"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "high"
+      ],
+      "photo": "present",
+      "priority": 3,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "mono",
+      "sample_pages": 2,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 47,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-mechanical-intern",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 机械实习（无照片、经历少）",
+      "asset": "hicv-word-resume-templates/templates/08_职业风格/机械类实习小容量模版（无实习经历，无照片）.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-mechanical-intern.png",
+      "route": "docx",
+      "purposes": [
+        "engineering",
+        "internship",
+        "campus",
+        "state-owned",
+        "research-institute"
+      ],
+      "styles": [
+        "professional",
+        "minimal"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "light"
+      ],
+      "photo": "none",
+      "priority": 5,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "purple",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 32,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-graduate",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 应届生",
+      "asset": "hicv-word-resume-templates/templates/09_行业专属/应届生简历模板.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-graduate.png",
+      "route": "docx",
+      "purposes": [
+        "campus",
+        "internship",
+        "general",
+        "state-owned"
+      ],
+      "styles": [
+        "classic",
+        "professional",
+        "colorful"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "blue-gold",
+      "family": "ribbon-collection",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-marketing-intern",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 营销实习",
+      "asset": "hicv-word-resume-templates/templates/09_行业专属/营销实习-单页113.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-marketing-intern.png",
+      "route": "docx",
+      "purposes": [
+        "business",
+        "internship",
+        "campus",
+        "state-owned"
+      ],
+      "styles": [
+        "professional",
+        "modern"
+      ],
+      "layout": "single",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 3,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "gray",
+      "sample_pages": 2,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false
+    },
+    {
+      "id": "hicv-english",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 英文单页",
+      "asset": "hicv-word-resume-templates/templates/11_英文简历/英文简历-单页10.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-english.png",
+      "route": "docx",
+      "purposes": [
+        "business",
+        "international",
+        "general",
+        "state-owned"
+      ],
+      "styles": [
+        "modern",
+        "colorful",
+        "professional"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 2,
+      "note": "英文行政/商务版式；原样例页尾拥挤，正式使用前调整内容容量、照片及版式并严格验收。保留来源及授权记录。",
+      "color": "blue",
+      "review_required": true,
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_edit_protection_enforced": false,
+      "word_table_count": 1
+    },
+    {
+      "id": "hicv-postgraduate-zh",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 中文版研究生复试",
+      "asset": "hicv-word-resume-templates/templates/12_研究生复试/复试单页001.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-postgraduate-zh.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional",
+        "classic"
+      ],
+      "layout": "table",
+      "languages": [
+        "zh"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "blue",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 0,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    },
+    {
+      "id": "hicv-postgraduate-en",
+      "source": "hicv-word-resume-templates",
+      "name": "HICV · 英文研究生复试",
+      "asset": "hicv-word-resume-templates/templates/12_研究生复试/复试单页017-英文.docx",
+      "preview": "hicv-word-resume-templates/previews/hicv-postgraduate-en.png",
+      "route": "docx",
+      "purposes": [
+        "graduate",
+        "research",
+        "international",
+        "research-institute"
+      ],
+      "styles": [
+        "academic",
+        "professional",
+        "classic"
+      ],
+      "layout": "single",
+      "languages": [
+        "en"
+      ],
+      "localizable": true,
+      "capacity": [
+        "medium",
+        "high"
+      ],
+      "photo": "present",
+      "priority": 4,
+      "note": "原生可编辑 Word 模板，保留上游 HICV 来源及授权说明。 已生成原生 Word 预览，按投递需求处理示例照片、个人内容和来源标识。",
+      "color": "gray",
+      "sample_pages": 1,
+      "preview_origin": "Microsoft Word first-page render",
+      "editable_text_present": true,
+      "word_table_count": 2,
+      "word_edit_protection_enforced": false,
+      "preferred_purposes": [
+        "research",
+        "graduate",
+        "research-institute"
+      ]
+    }
+  ]
+}

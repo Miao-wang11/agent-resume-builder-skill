@@ -1,0 +1,2 @@
+# Third-party resources are verified against their exact upstream Git blob bytes.
+assets/templates/** -text
