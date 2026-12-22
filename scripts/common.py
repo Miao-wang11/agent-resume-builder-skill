@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import shutil
 import subprocess
+import sys
 import unicodedata
 from pathlib import Path
 
@@ -181,6 +183,26 @@ def docx_text(path):
     return "\n".join(paragraph_text(p) for p in document_paragraphs(document).values())
 
 
+def libreoffice_executable():
+    executable = shutil.which("soffice") or shutil.which("libreoffice")
+    if executable:
+        return executable
+    if sys.platform == "win32":
+        for variable in ("ProgramFiles", "ProgramFiles(x86)", "ProgramW6432"):
+            root = os.environ.get(variable)
+            if root:
+                candidate = Path(root) / "LibreOffice" / "program" / "soffice.com"
+                if candidate.is_file():
+                    return str(candidate)
+                if candidate.with_suffix(".exe").is_file():
+                    return str(candidate.with_suffix(".exe"))
+    elif sys.platform == "darwin":
+        candidate = Path("/Applications/LibreOffice.app/Contents/MacOS/soffice")
+        if candidate.is_file():
+            return str(candidate)
+    return None
+
+
 def word_backend(operation, source, output, engine="auto"):
     source = Path(source).resolve()
     output = Path(output).resolve()
@@ -192,9 +214,10 @@ def word_backend(operation, source, output, engine="auto"):
 
     if engine not in ("auto", "word", "libreoffice"):
         raise ValueError(f"Unknown renderer: {engine}")
+    word_error = "Microsoft Word automation requires PowerShell on Windows."
     if engine in ("auto", "word"):
         powershell = shutil.which("pwsh") or shutil.which("powershell.exe")
-        if powershell:
+        if sys.platform == "win32" and powershell:
             try:
                 result = subprocess.run(
                     [powershell, "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
@@ -203,19 +226,20 @@ def word_backend(operation, source, output, engine="auto"):
                 )
                 if result.returncode == 0 and output.is_file() and output.stat().st_size:
                     return "Microsoft Word"
-                error = (result.stderr or result.stdout).strip()
+                word_error = (result.stderr or result.stdout).strip() or "Word produced no output."
             except subprocess.TimeoutExpired:
-                error = "Microsoft Word export/conversion timed out."
-            if engine == "word" or operation == "pdf-to-docx":
-                raise RuntimeError(f"Microsoft Word automation failed: {error}")
-        elif engine == "word" or operation == "pdf-to-docx":
-            raise RuntimeError("Microsoft Word automation requires PowerShell on Windows.")
+                word_error = "Microsoft Word export/conversion timed out."
+        if engine == "word" or operation == "pdf-to-docx":
+            raise RuntimeError(f"Microsoft Word automation failed: {word_error}")
 
     if operation != "docx-to-pdf":
         raise RuntimeError("PDF-to-DOCX requires Microsoft Word or an explicitly reconstructed DOCX.")
-    executable = shutil.which("soffice") or shutil.which("libreoffice")
+    executable = libreoffice_executable()
     if not executable:
-        raise RuntimeError("No Word export engine found. Use Microsoft Word or a configured LibreOffice renderer.")
+        message = "LibreOffice was not found. A working Microsoft Word or LibreOffice renderer is required."
+        if engine == "auto":
+            message += f" Word: {word_error}"
+        raise RuntimeError(message)
     import tempfile
 
     with tempfile.TemporaryDirectory(prefix="resume-lo-") as directory:
@@ -235,13 +259,22 @@ def word_backend(operation, source, output, engine="auto"):
 
 def render_pdf(path, directory, dpi=144):
     executable = shutil.which("pdftoppm")
-    if not executable:
-        raise RuntimeError("pdftoppm is required for visual verification.")
     directory = Path(directory).resolve()
     directory.mkdir(parents=True, exist_ok=True)
-    subprocess.run([executable, "-r", str(dpi), "-png", str(Path(path).resolve()), str(directory / "page")],
-                   check=True, capture_output=True, timeout=120)
-    pages = sorted(directory.glob("page-*.png"), key=lambda p: int(p.stem.rsplit("-", 1)[1]))
+    if executable:
+        subprocess.run([executable, "-r", str(dpi), "-png", str(Path(path).resolve()), str(directory / "page")],
+                       check=True, capture_output=True, timeout=120)
+        pages = sorted(directory.glob("page-*.png"), key=lambda p: int(p.stem.rsplit("-", 1)[1]))
+    else:
+        # pdfplumber already uses PDFium for page rasterization.
+        import pdfplumber
+
+        pages = []
+        with pdfplumber.open(path) as document:
+            for number, page in enumerate(document.pages, 1):
+                image_path = directory / f"page-{number}.png"
+                page.to_image(resolution=dpi).original.convert("RGB").save(image_path)
+                pages.append(image_path)
     if not pages:
         raise RuntimeError("PDF rendering produced no page images.")
     return pages

@@ -2,6 +2,37 @@
 
 面向大学生和应届毕业生的 Codex Skill。根据所学专业、目标单位、求职方向及招聘 JD，挖掘真实经历、优化简历内容、选择或适配模板，经过严格检查后交付 **同版式的可编辑 Word（`.docx`）和 PDF**。
 
+## 快速开始
+
+### 安装 Skill
+
+在已安装 Git 的 Windows 环境中，打开 PowerShell 并运行以下命令。
+
+```powershell
+git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "$env:USERPROFILE\.codex\skills\resume-builder"
+```
+
+macOS 或 Linux 可运行以下命令。
+
+```bash
+git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "${CODEX_HOME:-$HOME/.codex}/skills/resume-builder"
+```
+
+也可以下载或复制整个仓库，将包含 `SKILL.md` 的目录放到 Codex 的 `skills/resume-builder` 目录。Windows 使用自定义 `CODEX_HOME` 时，请将 Skill 安装到对应目录。
+
+### 直接使用
+
+重新开启 Codex 会话，使 Skill 被发现，然后输入自己的简历需求。
+
+```text
+使用 $resume-builder，根据我上传的简历及目标岗位，帮我优化校招简历。
+经历中有不清楚的地方请向我提问，最后交付可编辑 Word 和 PDF。
+```
+
+**通常只需安装 Skill，Python 环境和文档依赖由 Agent 自动检测与配置。** 若机器缺少文档导出软件或安装权限，Agent 会协助解决并说明所需操作。详细流程见 [运行环境与自动配置](#运行环境与自动配置)。
+
+通过 Git 克隆安装的用户可执行 `git pull --ff-only`（在 Skill 目录中运行）更新到最新版本。通过文件复制安装的用户可从仓库获取最新文件，并更新对应 Skill 目录。
+
 ## 适用场景
 
 - 从资料和个人经历出发，制作第一份实习或校招简历。
@@ -44,9 +75,12 @@ Skill 将专业知识、招聘场景和具体岗位要求分开组织，实现�
 
 最终 PDF 从交付的 DOCX 母版导出。脚本验证文字完整性、示例信息清理、Word 可编辑性、页数、页面尺寸及已确认照片，并独立重渲染 DOCX 与 PDF 进行逐页像素比较。完成每页视觉检查后发布两份已验证文件。
 
+各专业应届生简历默认优先一页。信息较少时，Skill 通过动态追问挖掘真实经历并适度丰富表达；实习、项目或科研成果丰富且单页会损失重点时，Skill 会说明多页与内容精简的具体取舍，与用户协商最终篇幅，再制作和验证确认后的简历。
+
 ```mermaid
 flowchart TD
-    A[已有简历或个人经历] --> B[动态追问与事实确认]
+    A[已有简历或个人经历] --> N[按需检测与准备文档环境]
+    N --> B[动态追问与事实确认]
     B --> C[专业与招聘场景识别]
     C --> D[岗位 JD 匹配]
     D --> E[STAR 经历撰写与结构组织]
@@ -87,6 +121,7 @@ flowchart TD
 │   ├── templates.md
 │   ├── custom-templates.md
 │   ├── template-sources.md
+│   ├── environment.md
 │   ├── delivery.md
 │   └── quality-checklist.md
 ├── assets/
@@ -96,6 +131,7 @@ flowchart TD
 └── scripts/
     ├── common.py
     ├── requirements.txt
+    ├── ensure_environment.py
     ├── download_templates.py
     ├── select_template.py
     ├── inspect_template.py
@@ -107,41 +143,31 @@ flowchart TD
 
 `SKILL.md` 是调用入口；`references/` 存放模块化写作、适配和验证规则；`assets/templates/` 管理模板、预览与固定版本来源；`scripts/` 执行模板选择、填充、导出及严格检查。
 
-## 环境要求
+## 运行环境与自动配置
 
-- Codex Desktop 或支持本地 Skill、文件和工具调用的 Codex 环境。
-- Python 3.11 或以上，安装 [脚本依赖](scripts/requirements.txt)。
-- Windows + Microsoft Word（推荐，已进行实际 Word 自动化生成及逐页一致性测试）。
-- Poppler 的 `pdftoppm` 命令，用于 PDF 页面渲染及视觉核验。
-- 在其他环境中可使用已配置的 LibreOffice 进行 DOCX 到 PDF 导出；PDF 直接转 DOCX 的 Word 路径需要 Microsoft Word。
+| 依赖 | 自动准备方式 |
+| --- | --- |
+| Codex | 使用支持本地 Skill、文件和工具调用的 Codex 环境。 |
+| Python 3.11 及以上 | 优先复用 Codex 自带或系统已有的 Python，需要时协助安装。 |
+| Python 文档库 | 缺少 [脚本依赖](scripts/requirements.txt) 时，在任务工作目录创建独立虚拟环境并安装，避免影响其他项目。 |
+| Word / LibreOffice | 优先使用 Windows 上已安装的 Microsoft Word，或使用可用的 LibreOffice，实际测试 DOCX 转 PDF 的能力。 |
+| PDF 页面预览 | 使用已有 Poppler 或随 Python 依赖安装的 PDFium，自动适配缺少 Poppler 的电脑。 |
 
-复杂图像型 PDF 模板需要提供视觉或 OCR 结构信息，实际还原效果取决于版式、字体和 Word 能表达的布局结构。最终生成的两种交付文件使用同一 DOCX 母版。
+首次处理文档时，Agent 运行 [环境预检脚本](scripts/ensure_environment.py)，验证 Python 库、真实文档导出和 PDF 页面渲染能力。合格环境会直接复用。确实需要安装的软件由 Agent 根据系统及权限协助配置；用户也可以直接进行纯文字的简历诊断和内容优化。完整机制见 [环境自动准备](references/environment.md)。
 
-## 安装与使用
+已在 Windows 和 Microsoft Word 环境验证已有运行时复用、隔离环境依赖安装、PDFium 渲染后备路径及 Word 与 PDF 一致性。LibreOffice 也提供导出路径。PDF 直接转 DOCX 的自动重排需要 Microsoft Word，其他环境可根据版式重建原生可编辑 Word 文档。复杂图像型 PDF 模板需要视觉或 OCR 结构信息，实际还原效果取决于版式、字体和 Word 能表达的布局结构。
 
-### 1. 安装 Skill
+## 可选模板资源
 
-Windows PowerShell：
+默认模板可以直接使用。需要扩充模板库时，可让 Agent 下载缺少的资源，开发者也可以在已准备好 Python 的环境中，从 Skill 目录运行以下命令。
 
-```powershell
-git clone https://github.com/Miao-wang11/agent-resume-builder-skill.git "$env:USERPROFILE\.codex\skills\resume-builder"
-cd "$env:USERPROFILE\.codex\skills\resume-builder"
-python -m pip install -r scripts/requirements.txt
-```
-
-如果使用 Codex 自带的工作区运行时，可直接使用其中已配置的 Python 及文档依赖。自定义 `CODEX_HOME` 的环境请将项目安装到对应的 `skills/resume-builder` 目录。
-
-### 2. 补齐可选模板库
-
-```powershell
+```text
 python scripts/download_templates.py
 ```
 
-公开仓库随附可分发的模板资源并保留上游许可。对于按上游来源获取的模板，下载脚本依据 [固定版本来源清单](assets/templates/sources.json) 直接获取文件并校验 Git blob 哈希；也可以通过 `--source` 仅下载指定来源，并使用 `--render-previews` 为缺失的 Word 模板生成预览。默认基础模板可直接使用。
+仓库随附可分发的模板资源并保留上游许可。下载脚本依据 [固定版本来源清单](assets/templates/sources.json) 获取额外文件并校验 Git blob 哈希，也可以通过 `--source` 仅下载指定来源，通过 `--render-previews` 为缺失的 Word 模板生成预览。命令中的 `python` 使用环境预检返回的实际解释器路径。
 
-### 3. 调用 Skill
-
-重新开启 Codex 会话或刷新 Skill 后，即可通过 `$resume-builder` 调用。
+## 使用示例
 
 ```text
 使用 $resume-builder，帮我根据上传的简历制作 Java 后端开发校招简历，
@@ -167,6 +193,7 @@ python scripts/download_templates.py
 
 | 脚本 | 用途 |
 | --- | --- |
+| `ensure_environment.py` | 复用已有 Python 或自动安装缺失依赖，实测 DOCX 导出和 PDF 页面渲染。 |
 | `download_templates.py` | 从固定上游提交下载或验证模板资源。 |
 | `select_template.py` | 按岗位、招聘场景、视觉风格和内容容量推荐本地模板。 |
 | `inspect_template.py` | 分析 DOCX/PDF 的文字、排版、段落、图片及可用结构。 |
@@ -174,7 +201,7 @@ python scripts/download_templates.py
 | `render_resume.py` | 填充最终确认的简历数据，生成暂存 DOCX 和 PDF。 |
 | `validate_resume.py` | 校验成稿、独立重渲染及验证后发布。 |
 
-例如，推荐符合央国企工程岗位需求的专业模板：
+例如，已准备好 Python 后，可以推荐符合央国企工程岗位需求的专业模板：
 
 ```powershell
 python scripts/select_template.py --purpose state-owned --purpose engineering --style professional --language zh --photo yes

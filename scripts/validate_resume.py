@@ -210,7 +210,8 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     verify = commands.add_parser("check")
     verify.add_argument("--work-dir", required=True, type=Path)
-    verify.add_argument("--max-pages", type=int, default=1)
+    verify.add_argument("--max-pages", type=int, default=1,
+                        help="Planned page limit (one by default; use the page limit agreed with the user after discussing trade-offs).")
     verify.add_argument("--reference", type=Path, help="Original PDF or DOCX template for side-by-side visual review.")
     deliver = commands.add_parser("publish")
     deliver.add_argument("--report", required=True, type=Path)

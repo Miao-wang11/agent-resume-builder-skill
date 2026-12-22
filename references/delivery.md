@@ -26,6 +26,7 @@
 
 ## 自动化组件
 
+- `scripts/ensure_environment.py`：自动检测运行时、补齐缺失的 Python 依赖并验证文档导出及页面渲染能力。
 - `scripts/select_template.py`：依据求职场景、用户审美、语言、布局及内容容量推荐模板，并定位实际资源和预览。
 - `scripts/inspect_template.py`：识别并解析用户上传的 Word 或 PDF 模板。
 - `scripts/adapt_template.py`：适配或重建可编辑 Word 模板，建立内容填充映射。
@@ -34,7 +35,7 @@
 
 ## 脚本执行流程
 
-使用具有 [requirements.txt](../scripts/requirements.txt) 中依赖的 Python，优先使用工作环境的运行时。需要可用的 Microsoft Word 或 LibreOffice PDF 导出引擎，以及 `pdftoppm` 渲染工具。Windows 本机 Word 可通过随附的后台 PowerShell 组件导出同一份 DOCX。
+先按 [环境自动准备](environment.md) 执行预检并读取返回的 `python` 和 `engine`。以下所有命令的 `python` 均使用检测返回的实际解释器路径，生成脚本的 `--engine` 参数使用预检通过的引擎。Windows 本机 Word 可通过随附的后台 PowerShell 组件导出同一份 DOCX，其他环境可使用 LibreOffice。页面渲染在没有 `pdftoppm` 时自动使用 Python 的 PDFium。
 
 ### 1. 组织内部简历数据
 
@@ -95,7 +96,11 @@ python scripts/render_resume.py --data resume.json --template template.docx --ma
 python scripts/validate_resume.py check --work-dir work-resume --max-pages 1
 ```
 
-任选对应模板来源的生成命令，不使用其余命令重复生成同一暂存目录。使用用户原 PDF 作为模板时，在检查命令增加 `--reference input.pdf` 以提供原版式的视觉对照。默认一页，按用户或材料实际需要调整 `--max-pages`。
+任选对应模板来源的生成命令；如果预检结果为 `libreoffice`，将示例中的 `--engine word` 改成 `--engine libreoffice`。使用用户原 PDF 作为模板时，在检查命令增加 `--reference input.pdf` 以提供原版式的视觉对照。
+
+依据 [应届生篇幅决策](resume-structure.md#应届生篇幅决策) 先确定本次简历的目标页数，再将相应上限传入 `--max-pages`。如果预计重要经历无法在清晰的一页内完整呈现，先向用户说明应届生优先一页、经历丰富可多页，以及增加篇幅与精简部分经历的实际取舍，协商确定最终方案后执行对应的生成和检查。例如确定采用两页时，执行 `python scripts/validate_resume.py check --work-dir work-resume --max-pages 2`。其他页数同理。所有实际交付页面均须通过检查。
+
+初次渲染超过一页时，检查报告页数及实际分页，优先修复不必要的换行、空白和版面问题。如果维持一页会牺牲重要项目或实习的关键表达，及时与用户讨论具体取舍；按已确认的多页或精简方案调整内容、模板和页数上限，再运行校验。协商中的候选文件可以内部暂存，正式交付以用户确认的方案为准。页数有明确约束的申请按其约束处理。
 
 自动检查包括 DOCX 编辑限制、数据完整性、残留或未经确认的文字、PDF 文本可提取性、字形及页面边界、页数和页面尺寸。独立重新渲染最终 DOCX，逐页与待交付 PDF 进行像素比较。自动报告记录对应文件散列值及检查结果。
 
